@@ -38,6 +38,13 @@ const nextConfig: NextConfig = {
   // SEO-friendly trailing slashes
   trailingSlash: false,
 
+  // The static resume PDF was retired; old links get the generated one.
+  async redirects() {
+    return [
+      { source: '/assets/:path*', destination: '/api/resume', permanent: true },
+    ];
+  },
+
   // Security headers
   async headers() {
     // Everything the site loads is same-origin (self-hosted fonts via
