@@ -38,14 +38,14 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://craigpestell.com'),
+  metadataBase: new URL('https://www.craigpestell.com'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: siteTitle,
     description: siteDescription,
-    url: 'https://craigpestell.com',
+    url: 'https://www.craigpestell.com',
     siteName: 'Craig Pestell Portfolio',
     type: 'website',
     locale: 'en_US',

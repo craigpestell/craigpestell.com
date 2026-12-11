@@ -15,6 +15,8 @@ export async function GET() {
       'Content-Type': 'application/pdf',
       'Content-Disposition': `attachment; filename="${fileName}"`,
       'Cache-Control': 'no-store',
+      // Keep the PDF out of search results; the home page is the canonical copy.
+      'X-Robots-Tag': 'noindex',
     },
   });
 }

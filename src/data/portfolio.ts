@@ -120,7 +120,7 @@ export const portfolioData: PortfolioData = {
     email: "craigpestell@gmail.com",
     phone: "+1 (415) 513-7188",
     location: "Vancouver, BC, Canada",
-    website: "https://craigpestell.com",
+    website: "https://www.craigpestell.com",
     linkedin: "https://linkedin.com/in/craigpestell",
     github: "https://github.com/craigpestell",
     profileImage: "/images/icons8-eggman-robotnik-480.png",
